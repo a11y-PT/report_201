@@ -30,7 +30,7 @@ Consulte aqui a última atualização: [Relatório {{ page.website }}](report.ht
 <details>
   <summary>Histórico de atualizações</summary>
   <ul aria-label="lista de relatórios já efetuados">
-    <li><a href="27112016_report.html">(27/01/2026). Relatório {{ page.website }}</a></li>
+    <li><a href="27112026_report.html">(27/01/2026). Relatório {{ page.website }}</a></li>
   </ul>
 </details>
 
