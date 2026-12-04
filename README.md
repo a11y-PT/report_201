@@ -1,6 +1,6 @@
 ---
 website: "C2E - Contratação Centralizada de energia"          # Entre as aspas escreve o nome do website
-date: "31/12/1999"                    # Entre as aspas escreve a data de criação do 1º relatório. Os restantes estão no histórico
+date: "27/01/2026"                    # Entre as aspas escreve a data de criação do 1º relatório. Os restantes estão no histórico
 uri: "https://apps.espap.gov.pt/C2E/"   # Entre as aspas escreve o domínio do website
 a11y_statement: "https://ppr-iam.espap.gov.pt/IAM/?client_id=c38612f1-c579-478e-ada8-75a28637dd37&state=b88d59ac-930c-4526-b182-14e9d46c8ed4&code_challenge=t9iBBNoLoRpWl4sXhgE-IsSmbivG3aqNfAf7ILS5Jm0&code_challenge_method=S256#" # Entre as aspas escreve o URL da Declaração de Acessibilidade do website
 a11y_statement_date: "05/09/2025"  # Entre as aspas escreve a data da Declaração de Acessibilidade
@@ -30,7 +30,8 @@ Consulte aqui a última atualização: [Relatório {{ page.website }}](report.ht
 <details>
   <summary>Histórico de atualizações</summary>
   <ul aria-label="lista de relatórios já efetuados">
-    <li><a href="27112026_report.html">(27/01/2026). Relatório {{ page.website }}</a></li>
+    <li><a href="04122026_report.html">(04/12/2026). Relatório {{ page.website }}</a></li>
+    <li><a href="27012026_report.html">(27/01/2026). Relatório {{ page.website }}</a></li>
   </ul>
 </details>
 
